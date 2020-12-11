@@ -1,4 +1,5 @@
 Welcome to the HouseMate wiki!
+The bulk of documentation for this project took place on Google Drive and Trello.  Links to these pages can be found throughout the wiki in the appropriate locations.
 
 Scrum Meeting Notes: [Meeting Notes](https://docs.google.com/document/d/1H5qFk95npB__HiY8uszXIXqHFF37atB5c3X5G6RrqAw/edit?usp=sharing)
 
