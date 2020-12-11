@@ -1,0 +1,1 @@
+[Sprint 1 Planning Notes](https://docs.google.com/document/d/1r-TzI7wt4wUg6LO7SeXtKc6BT6Ys1JXCAZAgQPX7b9s/edit?usp=sharing)
