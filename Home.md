@@ -4,4 +4,7 @@ Scrum Meeting Notes: https://docs.google.com/document/d/1H5qFk95npB__HiY8uszXIXq
 
 Features List: https://docs.google.com/document/d/1xXB91u_8eO7L7fBTb2cT5AxdA8KL6-gJ7jpYgE3-qMw/edit?usp=sharing
 
+All Sprint planning meetings were primarily documented via the Agile board on Trello: https://trello.com/b/JnNU0FBl/agile-sprint-board
+During these meetings, group members were responsible for populating the Sprint backlog with tasks to be completed during the Sprint, as well as categorizing some backlog items and claiming items to work on at the outset of the Sprint
+
 Group Members: Adam, Andrew, Ashley, Blake, Fatima, Kadian
